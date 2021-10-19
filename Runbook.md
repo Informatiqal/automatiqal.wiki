@@ -33,7 +33,8 @@ environment: {
 Array of tasks. The tasks are executed in "order of appearance" one after another
 
 ```javascript
+// array of tasks
 // for info about the different tasks please check:
-//
+// https://github.com/Informatiqal/automatiqal/wiki/Tasks
 tasks: [];
 ```
