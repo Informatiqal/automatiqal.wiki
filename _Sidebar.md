@@ -7,7 +7,7 @@
   - [Header](https://github.com/Informatiqal/automatiqal/wiki/Authentication#header)
   - [Session](https://github.com/Informatiqal/automatiqal/wiki/Authentication#session)
   - [Ticket](https://github.com/Informatiqal/automatiqal/wiki/Authentication#ticket)
-- Input format
-- How to use
+- [Runbook structure](https://github.com/Informatiqal/automatiqal/wiki/Runbook)
+- [Tasks](https://github.com/Informatiqal/automatiqal/wiki/Tasks)
 - [Events](https://github.com/Informatiqal/automatiqal/wiki/Events)
 - [Projects based on Automatiqal](https://github.com/Informatiqal/automatiqal/wiki/Dependencies)
