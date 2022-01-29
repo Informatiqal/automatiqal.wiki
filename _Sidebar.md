@@ -14,3 +14,4 @@
 - [Operations list](https://github.com/Informatiqal/automatiqal/wiki/Operations)
   - [About](https://github.com/Informatiqal/automatiqal/wiki/Operations_About)
   - [App](https://github.com/Informatiqal/automatiqal/wiki/Operations_App)
+  - [Certificate](https://github.com/Informatiqal/automatiqal/wiki/Operations_Certificate)
