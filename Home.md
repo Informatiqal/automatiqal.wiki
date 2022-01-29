@@ -5,3 +5,4 @@
 - [Tasks](https://github.com/Informatiqal/automatiqal/wiki/Tasks)
 - [Events](https://github.com/Informatiqal/automatiqal/wiki/Events)
 - [Projects based on Automatiqal](https://github.com/Informatiqal/automatiqal/wiki/Dependencies)
+- [Operations](https://github.com/Informatiqal/automatiqal/wiki/Operations)

@@ -1,0 +1,2 @@
+- [About](https://github.com/Informatiqal/automatiqal/wiki/Operations_About)
+- [App](https://github.com/Informatiqal/automatiqal/wiki/Operations_About)
