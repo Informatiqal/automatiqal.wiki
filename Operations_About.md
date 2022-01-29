@@ -1,10 +1,20 @@
 ## About
 
+Base repository endpoint: `qrs/about`
+
+> Details marked in **bold** are mandatory
+
 - `about.apiDefaults`
-  - filter/source required `false`
-  - options `false`
+
   - details
+    - **path `string`**
+
 - `about.apiDescription`
-  - filter/source required `false`
-  - options `false`
-  - details
+
+- `about.apiRelations`
+
+- `about.enums`
+
+- `about.get`
+
+- `about.openApi`
