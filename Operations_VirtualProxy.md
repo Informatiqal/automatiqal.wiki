@@ -1,0 +1,101 @@
+## Virtual Proxy
+
+Base repository endpoint: `qrs/virtualproxyconfig`
+
+> Details marked in **bold** are mandatory
+
+- `virtualProxy.create`
+
+  - details
+    - **name `string`**
+    - **prefix `string`**
+    - **sessionCookieHeaderName `string`**
+    - description (optional) `string`
+    - tags (optional) `[string]`
+    - customProperties (optional) `[string]` (each element in format `cpName=cpValue`)
+    - authenticationModuleRedirectUri (optional) `string`
+    - loadBalancingServerNodes (optional) `[string]` - name of nodes (not their id)
+    - websocketCrossOriginWhiteList (optional) `string`
+    - additionalResponseHeaders (optional) `string`
+    - authenticationMethod (optional) `string`. One of:
+      - Ticket
+      - HeaderStaticUserDirectory
+      - HeaderDynamicUserDirectory
+      - static
+      - dynamic
+      - SAML
+      - JWT
+    - samlMetadataIdP (optional) `string`
+    - samlHostUri (optional) `string`
+    - samlEntityId (optional) `string`
+    - samlAttributeUserId (optional) `string`
+    - samlAttributeUserDirectory (optional) `string`
+    - samlAttributeMap (optional) `[string]`
+    - samlSlo (optional) `bool`
+    - jwtPublicKeyCertificate (optional) `string`
+    - jwtAttributeUserId (optional) `string`
+    - jwtAttributeUserDirectory (optional) `string`
+    - jwtAttributeMap (optional) `[string]`
+    - sessionInactivityTimeout (optional) `number`
+    - oidcConfigurationEndpointUri (optional) `string`
+    - oidcClientId (optional) `string`
+    - oidcClientSecret (optional) `string`
+    - oidcRealm (optional) `string`
+    - oidcAttributeSub (optional) `string`
+    - oidcAttributeName (optional) `string`
+    - oidcAttributeGroups (optional) `string`
+    - oidcAttributeEmail (optional) `string`
+    - oidcAttributeClientId (optional) `string`
+    - oidcAttributePicture (optional) `string`
+    - oidcScope (optional) `string`
+    - oidcAttributeMap (optional) `[string]`
+
+- `virtualProxy.update`
+
+  - filter/source required
+  - options
+    - appendCustomProps (optional) `bool`
+    - appendTags (optional) `bool`
+  - details
+    - name `string`
+    - prefix `string`
+    - sessionCookieHeaderName `string`
+    - description (optional) `string`
+    - tags (optional) `[string]`
+    - customProperties (optional) `[string]` (each element in format `cpName=cpValue`)
+    - authenticationModuleRedirectUri (optional) `string`
+    - loadBalancingServerNodes (optional) `[string]` - name of nodes (not their id)
+    - websocketCrossOriginWhiteList (optional) `string`
+    - additionalResponseHeaders (optional) `string`
+    - authenticationMethod (optional) `string`. One of:
+      - Ticket
+      - HeaderStaticUserDirectory
+      - HeaderDynamicUserDirectory
+      - static
+      - dynamic
+      - SAML
+      - JWT
+    - samlMetadataIdP (optional) `string`
+    - samlHostUri (optional) `string`
+    - samlEntityId (optional) `string`
+    - samlAttributeUserId (optional) `string`
+    - samlAttributeUserDirectory (optional) `string`
+    - samlAttributeMap (optional) `[string]`
+    - samlSlo (optional) `bool`
+    - jwtPublicKeyCertificate (optional) `string`
+    - jwtAttributeUserId (optional) `string`
+    - jwtAttributeUserDirectory (optional) `string`
+    - jwtAttributeMap (optional) `[string]`
+    - sessionInactivityTimeout (optional) `number`
+    - oidcConfigurationEndpointUri (optional) `string`
+    - oidcClientId (optional) `string`
+    - oidcClientSecret (optional) `string`
+    - oidcRealm (optional) `string`
+    - oidcAttributeSub (optional) `string`
+    - oidcAttributeName (optional) `string`
+    - oidcAttributeGroups (optional) `string`
+    - oidcAttributeEmail (optional) `string`
+    - oidcAttributeClientId (optional) `string`
+    - oidcAttributePicture (optional) `string`
+    - oidcScope (optional) `string`
+    - oidcAttributeMap (optional) `[string]`
