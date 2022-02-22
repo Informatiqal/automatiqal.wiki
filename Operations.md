@@ -1,3 +1,5 @@
+**More will be added soon**
+
 At the moment the following operations are implemented:
 
 - [About](https://github.com/Informatiqal/automatiqal/wiki/Operations_About)
