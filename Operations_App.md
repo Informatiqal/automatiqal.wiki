@@ -15,6 +15,8 @@ Base repository endpoint: `qrs/app`
 
   - **filter `string`**
 
+- `app.getAll`
+
 - `app.publish`
 
   - filter/source required
@@ -47,8 +49,16 @@ Base repository endpoint: `qrs/app`
     - stream (optional) `string`
 
 - `app.upload`
+
   - details
     - **name `string`**
     - **file `Buffer`**
     - keepData (optional) `bool`
     - excludeDataConnections (optional) `bool`
+
+- `app.uploadAndReplace`
+  - details
+    - **name `string`**
+    - **file `Buffer`**
+    - **targetAppId `string`**
+    - keepData (optional) `bool`
