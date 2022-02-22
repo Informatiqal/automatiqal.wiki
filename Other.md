@@ -60,6 +60,7 @@ To allow update/remove of multiple objects the task options should set `allowMul
   },
   {
     name: "Update all apps",
+    operation: "app.update",
     source: "Get all apps",
     options: {
       allowMultiple: true, // allow operations on multiple objects
@@ -72,3 +73,53 @@ To allow update/remove of multiple objects the task options should set `allowMul
     },
   },
 ```
+
+## Filter and source
+
+Some tasks require input data. The data can be passed by either `filter` or `source` properties:
+
+### Filter
+
+Uses [Qlik Repo API filtering](https://help.qlik.com/en-US/sense-developer/May2021/Subsystems/RepositoryServiceAPI/Content/Sense_RepositoryServiceAPI/RepositoryServiceAPI-Filtering.htm) syntax to retrieve the required data from the Repository itself before execute the task.
+
+For example:
+
+```javascript
+{
+  name: "Update all apps in 'Monitoring apps' Stream",
+  operation: "app.update",
+  filter: "stream.name eq 'Monitoring apps'",
+  ...
+}
+```
+
+```javascript
+{
+  name: "Update all apps with custom property",
+  operation: "app.update",
+  filter: "@TestCustomProp eq 'Value 1' or @TestCustomProp eq 'Value 2'",
+  ...
+}
+```
+
+### Source
+
+Source is used to specify that the input data, for the current task, is the result from previous executed task.
+
+For example:
+
+```javascript
+{
+  name: "Get all apps filter",
+  operation: "app.get",
+  filter: "stream.name eq 'Monitoring apps'",
+},
+{
+  name: "Update all apps in 'Monitoring apps' Stream",
+  operation: "app.update",
+  source: "Get all apps filter",
+  ...
+}
+```
+
+In the example above the second task will use the result from the first task (`Get all apps filter`) and update only the apps returned by the it.
