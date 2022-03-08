@@ -7,6 +7,7 @@
 - [Tasks](https://github.com/Informatiqal/automatiqal/wiki/Tasks)
 - [Events](https://github.com/Informatiqal/automatiqal/wiki/Events)
 - [Operations](https://github.com/Informatiqal/automatiqal/wiki/Operations)
+- [onError](https://github.com/Informatiqal/automatiqal/wiki/OnError)
 - Other
   - [Setting custom properties values](https://github.com/Informatiqal/automatiqal/wiki/Other#setting-custom-properties-values)
   - [Appending custom properties and tags](https://github.com/Informatiqal/automatiqal/wiki/Other#appending-custom-properties-and-tags)
